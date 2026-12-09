@@ -1,5 +1,9 @@
 # ArchEHR-QA
-This repository is the official implementation of the paper (currently under review) from the WisPerMed Team for the  BioNLP 2025 Challenge: https://archehr-qa.github.io/ 
+This repository is the official implementation of the WisPerMed Team's paper for the BioNLP 2025 shared task [ArchEHR-QA](https://archehr-qa.github.io/).
+
+**Paper:** Büns, Damm, Pakull, Nensa, Livingstone: *WisPerMed at ArchEHR-QA 2025: A Modular, Relevance-First Approach for Grounded Question Answering on Eletronic Health Records.* Proceedings of the 24th Workshop on Biomedical Language Processing (Shared Tasks), pages 41–49, Vienna, Austria, August 2025. [ACL Anthology](https://aclanthology.org/2025.bionlp-share.5/) · DOI [10.18653/v1/2025.bionlp-share.5](https://doi.org/10.18653/v1/2025.bionlp-share.5)
+
+Part of [RP16_Buens_Jan-Henning](https://github.com/rtg-wispermed/RP16_Buens_Jan-Henning) (RTG WisPerMed, Research Project 16).
 
 ## Abstract
 Automatically answering patient questions
@@ -52,3 +56,21 @@ Models were trained and executed on a single Nvidia RTX4080 Super (16GB)
 Run training: *python main.py --xml_path data/dev/archehr-qa.xml --key_path data/dev/archehr-qa_key.json --test_xml_path data/dev/archehr-qa.xml --output_path results.json --train --augment --num_augmentations 4*
 
 Run evaluation: *python evaluation/scoring.py --submission_path results.json --key_path data/dev/archehr-qa_key.json --data_path data/dev/archehr-qa.xml --out_file_path scores.json*
+
+## Citation
+
+```bibtex
+@inproceedings{buns-etal-2025-wispermed,
+  title     = {{W}is{P}er{M}ed at {A}rch{EHR}-{QA} 2025: A Modular, Relevance-First Approach for Grounded Question Answering on Eletronic Health Records},
+  author    = {B{\"u}ns, Jan-Henning and Damm, Hendrik and Pakull, Tabea and Nensa, Felix and Livingstone, Elisabeth},
+  editor    = {Soni, Sarvesh and Demner-Fushman, Dina},
+  booktitle = {Proceedings of the 24th Workshop on Biomedical Language Processing (Shared Tasks)},
+  month     = aug,
+  year      = {2025},
+  address   = {Vienna, Austria},
+  publisher = {Association for Computational Linguistics},
+  pages     = {41--49},
+  doi       = {10.18653/v1/2025.bionlp-share.5},
+  url       = {https://aclanthology.org/2025.bionlp-share.5/}
+}
+```
